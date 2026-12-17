@@ -12,4 +12,4 @@ I'm a data analytics student at Year Up United. I use SQL and Python to explore 
 
 ## Portfolio website
 
-I'm building a Google Sites portfolio with project walkthroughs and screenshots. I'll add the link here when it's published.
+(https://sites.google.com/view/ricardosanroman-data-portfolio?usp=sharing)
